@@ -1,0 +1,4 @@
+commit-msg:
+  jobs:
+    - name: check-emoji-shortcode
+      run: bash .lefthook/commit-msg/check-emoji-shortcode.sh {1}
